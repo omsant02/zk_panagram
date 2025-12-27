@@ -5,6 +5,12 @@ proofs/
 # Nargo cache
 .nargo/
 
+# Foundry/Forge artifacts (contracts subdirectory)
+contracts/cache/
+contracts/out/
+contracts/lib/
+contracts/broadcast/
+
 # Environment variables
 .env
 .env.local
